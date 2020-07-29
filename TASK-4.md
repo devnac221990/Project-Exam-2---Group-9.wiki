@@ -22,9 +22,15 @@ for filename in os.listdir(filepath):
 
 2)preprocessing data using NLP library
 We apply Tokenization which can be used to obtain the tokens and their index in all headlines after that every text in the data converted to sequence of tokens. ( this to predict next word/token). I took ex. Print first10 sequence.
+https://github.com/devnac221990/Project-Exam-2---Group-9/blob/master/Documentation/Screenshots/Task%204/Q4%20text_generation%20sourcecode
 
 3) we need to fill the sequence to make all the sequence the same length by using padding in the same time need padding sequence to get predictor and labels. And call the create model to create the sequential method
-4)build the model by creating the required model. using LSTM for text generation as shown in pic- link
+https://github.com/devnac221990/Project-Exam-2---Group-9/blob/master/Documentation/Screenshots/Task%204/Q4%20text_generation%20sourcecode
+https://github.com/devnac221990/Project-Exam-2---Group-9/blob/master/Documentation/Screenshots/Task%204/Q4%20text_generation%20sourcecode
+4)build the model by creating the required model. using LSTM for text generation .
+
 
 Output result: as shown all healines list length as shown
 
+https://github.com/devnac221990/Project-Exam-2---Group-9/blob/master/Documentation/Screenshots/Task%204/Q4%20text_generation%20output1.PNG
+https://github.com/devnac221990/Project-Exam-2---Group-9/blob/master/Documentation/Screenshots/Task%204/Q4%20text_generation%20output2.PNG
