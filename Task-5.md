@@ -250,7 +250,47 @@ history = model.fit(train_img_pca, y_train,batch_size=batch_size,epochs=epochs,v
                     validation_data=(test_img_pca, y_test))
 
 # Output for Autoencoder:
-
+Train on 50000 samples, validate on 10000 samples
+Epoch 1/20
+50000/50000 [==============================] - 261s 5ms/step - loss: 0.0074 - accuracy: 0.6590 - val_loss: 0.0277 - val_accuracy: 0.6061
+Epoch 2/20
+50000/50000 [==============================] - 260s 5ms/step - loss: 0.0017 - accuracy: 0.7708 - val_loss: 0.0057 - val_accuracy: 0.7020
+Epoch 3/20
+50000/50000 [==============================] - 263s 5ms/step - loss: 0.0011 - accuracy: 0.8023 - val_loss: 0.0011 - val_accuracy: 0.7983
+Epoch 4/20
+50000/50000 [==============================] - 265s 5ms/step - loss: 8.8871e-04 - accuracy: 0.8213 - val_loss: 8.8343e-04 - val_accuracy: 0.8181
+Epoch 5/20
+50000/50000 [==============================] - 261s 5ms/step - loss: 7.2274e-04 - accuracy: 0.8364 - val_loss: 0.0011 - val_accuracy: 0.8323
+Epoch 6/20
+50000/50000 [==============================] - 261s 5ms/step - loss: 6.3652e-04 - accuracy: 0.8477 - val_loss: 7.3620e-04 - val_accuracy: 0.8484
+Epoch 7/20
+50000/50000 [==============================] - 264s 5ms/step - loss: 5.8356e-04 - accuracy: 0.8552 - val_loss: 6.8308e-04 - val_accuracy: 0.8401
+Epoch 8/20
+50000/50000 [==============================] - 275s 6ms/step - loss: 5.4768e-04 - accuracy: 0.8610 - val_loss: 5.4513e-04 - val_accuracy: 0.8480
+Epoch 9/20
+50000/50000 [==============================] - 280s 6ms/step - loss: 4.9803e-04 - accuracy: 0.8648 - val_loss: 4.0529e-04 - val_accuracy: 0.8677
+Epoch 10/20
+50000/50000 [==============================] - 278s 6ms/step - loss: 4.5618e-04 - accuracy: 0.8673 - val_loss: 5.4471e-04 - val_accuracy: 0.8663
+Epoch 11/20
+50000/50000 [==============================] - 282s 6ms/step - loss: 4.6053e-04 - accuracy: 0.8673 - val_loss: 4.0792e-04 - val_accuracy: 0.8657
+Epoch 12/20
+50000/50000 [==============================] - 282s 6ms/step - loss: 4.1338e-04 - accuracy: 0.8715 - val_loss: 3.8943e-04 - val_accuracy: 0.8789
+Epoch 13/20
+50000/50000 [==============================] - 265s 5ms/step - loss: 3.8926e-04 - accuracy: 0.8733 - val_loss: 3.7604e-04 - val_accuracy: 0.8590
+Epoch 14/20
+50000/50000 [==============================] - 263s 5ms/step - loss: 3.8975e-04 - accuracy: 0.8747 - val_loss: 3.9238e-04 - val_accuracy: 0.8375
+Epoch 15/20
+50000/50000 [==============================] - 261s 5ms/step - loss: 3.8744e-04 - accuracy: 0.8775 - val_loss: 3.6366e-04 - val_accuracy: 0.8264
+Epoch 16/20
+50000/50000 [==============================] - 260s 5ms/step - loss: 3.8310e-04 - accuracy: 0.8779 - val_loss: 3.5757e-04 - val_accuracy: 0.8746
+Epoch 17/20
+50000/50000 [==============================] - 263s 5ms/step - loss: 3.6407e-04 - accuracy: 0.8799 - val_loss: 3.6146e-04 - val_accuracy: 0.8854
+Epoch 18/20
+50000/50000 [==============================] - 263s 5ms/step - loss: 3.5967e-04 - accuracy: 0.8814 - val_loss: 3.4899e-04 - val_accuracy: 0.8870
+Epoch 19/20
+50000/50000 [==============================] - 263s 5ms/step - loss: 3.3726e-04 - accuracy: 0.8828 - val_loss: 3.4906e-04 - val_accuracy: 0.8743
+Epoch 20/20
+50000/50000 [==============================] - 263s 5ms/step - loss: 3.2019e-04 - accuracy: 0.8870 - val_loss: 6.5272e-04 - val_accuracy: 0.8774
 
 # Output for PCA and three-layer model:
 
