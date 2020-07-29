@@ -249,10 +249,10 @@ model.compile(loss='categorical_crossentropy',
 history = model.fit(train_img_pca, y_train,batch_size=batch_size,epochs=epochs,verbose=1,
                     validation_data=(test_img_pca, y_test))
 
-- Output for Autoencoder:
+# Output for Autoencoder:
 
 
-- Output for PCA and three-layer model:
+# Output for PCA and three-layer model:
 
 Model: "sequential_1"
 _________________________________________________________________
